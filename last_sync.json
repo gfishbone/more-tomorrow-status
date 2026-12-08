@@ -1,8 +1,8 @@
 {
- "checked_at_et": "2026-12-07 18:58:57",
- "date_et": "2026-12-07",
+ "checked_at_et": "2026-12-08 17:02:02",
+ "date_et": "2026-12-08",
  "step_outcome": "success",
- "log": "sync_2026-12-07_185857.log",
+ "log": "sync_2026-12-08_170202.log",
  "warnings": [],
  "summary": "New poems: 1\nTitle collisions resolved: 0\nText/tag refreshes applied: 1\nUntagged poems needing review: 0\nLore compendium entries needing write-up: 2\nTag-count mismatches remaining: 0\nDone.",
  "warnings_total": 0,
