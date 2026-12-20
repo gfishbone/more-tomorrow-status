@@ -1,10 +1,10 @@
 {
- "checked_at_et": "2026-12-19 10:34:01",
- "date_et": "2026-12-19",
+ "checked_at_et": "2026-12-20 10:46:55",
+ "date_et": "2026-12-20",
  "step_outcome": "success",
- "log": "sync_2026-12-19_103401.log",
+ "log": "sync_2026-12-20_104655.log",
  "warnings": [],
- "summary": "New poems: 1\nTitle collisions resolved: 0\nText/tag refreshes applied: 1\nUntagged poems needing review: 0\nLore compendium entries needing write-up: 2\nTag-count mismatches remaining: 0\nDone.",
+ "summary": "New poems: 1\nTitle collisions resolved: 0\nText/tag refreshes applied: 22\nUntagged poems needing review: 0\nLore compendium entries needing write-up: 2\nTag-count mismatches remaining: 0\nDone.",
  "warnings_total": 0,
  "warnings_omitted": 0
 }
